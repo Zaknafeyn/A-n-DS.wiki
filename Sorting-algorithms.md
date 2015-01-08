@@ -8,6 +8,7 @@
  - [Inserion sorts](https://dotnetfiddle.net/3dsifx)
  - [Recursive insertion sort](https://dotnetfiddle.net/KR5k2v)
  - [Merge sort](https://dotnetfiddle.net/pgR9rX)
+ - [Heap sort](https://dotnetfiddle.net/IeAGYe)
 
 ### Useful articles (RU)
 [Введение в анализ сложности алгоритмов. Часть 1](http://habrahabr.ru/post/196560/)   
