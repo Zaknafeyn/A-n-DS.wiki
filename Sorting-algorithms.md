@@ -1,5 +1,6 @@
 # Sorting algorithms - tasks and solutions
 
+[T. Cormen - Introduction to algorithms](https://dl.dropboxusercontent.com/u/16372815/techbooks/Algorithms/t._cormen_-_introduction_to_algorithms_3rd_edition.pdf)   
 [Sorting algorithm comparison](http://en.wikipedia.org/wiki/Sorting_algorithm#Comparison_of_algorithms)   
 [Algorithm comparison (habrahabr)](http://habrahabr.ru/post/188010/)
 
