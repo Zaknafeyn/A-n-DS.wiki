@@ -5,4 +5,4 @@
 
 ##Implementation samples
  - [Heap](https://dotnetfiddle.net/rcPQJ8)
- - [Priority queue]()
+ - [Priority queue](https://dotnetfiddle.net/YOoxH3)
