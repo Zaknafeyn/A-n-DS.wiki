@@ -1,3 +1,6 @@
+###Literature
+[*T. Cormen - Introduction to algorithms. PDF*](https://dl.dropboxusercontent.com/u/16372815/techbooks/Algorithms/t._cormen_-_introduction_to_algorithms_3rd_edition.pdf)    
+
 # Table of content
 
 [[Sorting algorithms|Sorting-algorithms]] (reviewing traversals, divide and conquer, different sorting algorithms, search in trees)   
