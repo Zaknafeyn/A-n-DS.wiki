@@ -4,6 +4,8 @@
 [*T. Cormen - Introduction to algorithms. PDF. (RU)*](http://e-maxx.ru/bookz/files/cormen.pdf)
 # Table of content
 
+[*Cracking the coding interview*](http://www.mktechnicalclasses.com/Notes/Cracking%20the%20Coding%20Interview,%204%20Edition%20-%20150%20Programming%20Interview%20Questions%20and%20Solutions.pdf)
+
 [[Sorting algorithms|Sorting-algorithms]] (reviewing traversals, divide and conquer, different sorting algorithms, search in trees)   
 [[Multithreading|Multithreading]]   
 [[Data structures|data-structures]]   
