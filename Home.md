@@ -13,3 +13,4 @@
 [[Graphs|graphs]]   
 [[OOD and patterns|ood-and-patterns]] (common patterns of object-oriented design)   
 [[Databases|databases]]
+[[Strings|strings]]
